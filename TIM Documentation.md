@@ -145,7 +145,9 @@ You can copy and paste text to the console. Select text with the mouse, and use 
 
 ![](http://retro.hansotten.nl/wp-content/uploads/2026/05/pastescroll-1024x573.jpg)
 
-Received characters by the console are handled as follows, a subset of the ANSI/VT100 set.
+Received characters by the console are handled as follows, the full ANSI/VT100 set is implemented.
+
+Here a workable subset, see the ANSI/VT100 spec for a complete set.
 
 **Single control character**
 
@@ -230,18 +232,6 @@ FG = foreground
 BG = background
 High = higher intensity
 
-Note that setting colors is implemented in a limited way.
-Combining attributes and fore/background in one Escape sequence is not supported.
-If you want to use for example
-
-```
-ESC [1;31;104m (bold, red foreground, blue background)
-```
-
-you will have to use
-
-```
-ESC[1m  ESC[31m ESC[104m
 ```
 
 Printable character (>= $20): placed on screen where the cursor is, cursor moved to next position.
