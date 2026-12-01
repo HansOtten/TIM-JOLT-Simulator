@@ -363,10 +363,9 @@ Invalid instructions are marked as 'Unknown'.
 - The archive with the TIM Simulator sources TIMSIMs09.zip (or higher version).
 - Unpack in a folder, avoid blanks in folder and filenames
 - Start the IDE by clicking on TIMSIM.lpi
+- Add packages Lazserial and BGRABitmap 
 - Build with Run - Build
 - On Windows a Setup installable can be made with Inno Setup, TIMSIM.iss and compile with Inno Studio.
-
-**Note** that the font used is Courier New. Install ttf cour.ttf on Linux in /home/pi/.fonts to prevent substitution with artefacts
 
 ### The include files with TIM ROM and 6502 code
 
