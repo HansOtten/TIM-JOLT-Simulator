@@ -29,7 +29,7 @@ Just for fun and a tribute, it looks and feels and functions as a real Jolt or S
 What the TIM Simulator does not do as the real TIM/Superjolt:
 
 - The CPU runs as fast as the host CPU allows, and lets the host operating system do some work like key and display and other applications running and continue the emulation loop until the user stops the 6502 CPU.
-  The speed is therefore dependent on the host CPU. Running the classic Clock program, showing a HHMMSS clock on the LEDs, on my Intel core I7 one minute real time has the clock show 1 hour 37 minutes.
+  The speed is therefore dependent on the host CPU. 
   The CPU is halted every 1000 clock ticks to give the GUI of the program a chance to handle mouse and keyboard and screen updates like the stop key.
   This works well on modern PCs.
 - The CPU emulation may not be perfect, only valid and documented opcodes are implemented, especially ADC and SBC have many, not emulated here, undocumented issues.
